@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextGen Solutions - Freelance Web & App Developer</title>
+    <style>
+        /* --- Basic Setup & Typography --- */
+        :root {
+            --primary-color: #007BFF; /* A professional blue */
+            --secondary-color: #f4f4f9; /* Light grey background */
+            --text-color: #333;
+            --heading-font: 'Arial', sans-serif;
+            --body-font: 'Georgia', serif;
+        }
+
+        body {
+            font-family: var(--body-font);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #fff;
+            color: var(--text-color);
+        }
+
+        h1, h2, h3 {
+            font-family: var(--heading-font);
+            font-weight: 700;
+            color: #1a1a1a;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+        
+        section {
+            padding: 50px 0;
+        }
+        
+        section:nth-child(even) {
+            background-color: var(--secondary-color);
+        }
+
+        /* --- Header & Hero Section --- */
+        .hero {
+            background-color: var(--primary-color);
+            color: #fff;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            color: #fff;
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* --- Pricing & Service Tables --- */
+        .table-container {
+            overflow-x: auto; /* For responsiveness on small screens */
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 25px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: var(--primary-color);
+            color: #fff;
+            font-family: var(--heading-font);
+        }
+
+        tr:nth-child(even) {
+            background-color: var(--secondary-color);
+        }
+
+        tr:hover {
+            background-color: #e9e9e9;
+        }
+        
+        td:nth-child(3) { /* "Our Price" column */
+            font-weight: bold;
+            color: #28a745; /* Green color for your price */
+        }
+        
+        td:nth-child(4) { /* "Market Average" column */
+            color: #6c757d;
+            text-decoration: line-through;
+        }
+
+        /* --- Why Choose Us Section --- */
+        .features ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .features li {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            padding-left: 30px;
+            position: relative;
+        }
+        .features li::before {
+            content: '✔';
+            color: var(--primary-color);
+            position: absolute;
+            left: 0;
+        }
+
+        /* --- Portfolio Section --- */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+        .portfolio-item {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            background: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .portfolio-item h3 {
+            margin-top: 0;
+            color: var(--primary-color);
+        }
+
+        /* --- How It Works Section --- */
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+        .process-step {
+            background: var(--secondary-color);
+            padding: 25px;
+            border-left: 4px solid var(--primary-color);
+        }
+
+        /* --- FAQ Section --- */
+        .faq-item {
+            margin-bottom: 15px;
+        }
+        .faq-item strong {
+            display: block;
+            margin-bottom: 5px;
+            color: var(--primary-color);
+        }
+
+        /* --- Call to Action & Footer --- */
+        .cta {
+            text-align: center;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.2rem;
+            font-family: var(--heading-font);
+            margin-top: 20px;
+            transition: background-color 0.3s ease;
+        }
+        .cta-button:hover {
+            background-color: #0056b3; /* Darker blue on hover */
+        }
+        
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        footer a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        /* --- Responsive Design --- */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            th, td {
+                font-size: 0.9rem;
+                padding: 8px 10px;
+            }
+            .process-grid, .portfolio-grid {
+                 grid-template-columns: 1fr;
+            }
+        }
+
+        /* --- View Project Button --- */
+.view-project-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 18px;
+    background-color: var(--primary-color);
+    color: #fff;
+    text-decoration: none;
+    font-family: var(--heading-font);
+    font-size: 0.95rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.view-project-btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="container">
+            <h1> NetGen Solutions</h1>
+            <h1>Affordable & Professional Websites and Apps</h1>
+            <p>I build high-quality, modern websites and mobile apps (for both iOS and Android) at prices that won't break your budget. Let's bring your vision to life! 🚀</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="websites">
+            <div class="container">
+                <h2>Website Development Services</h2>
+                <p>From simple pages to complex e-commerce stores, I create websites that are fast, secure, and look great on any device.</p>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Website Type</th>
+                                <th>What’s Included</th>
+                                <th>Our Price (India)</th>
+                                <th>Market Average (India)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Simple Static Website</strong> (3–5 pages)</td>
+                                <td>Home, About, Contact, basic info</td>
+                                <td>₹5,000 – ₹12,000</td>
+                                <td>₹10,000 – ₹25,000</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Business Website</strong></td>
+                                <td>Responsive design, Contact form, Basic SEO</td>
+                                <td>₹13,000 – ₹35,000</td>
+                                <td>₹20,000 – ₹50,000</td>
+                            </tr>
+                            <tr>
+                                <td><strong>E-Commerce Website</strong> (WordPress/Shopify)</td>
+                                <td>Product pages, Cart, Payment gateway</td>
+                                <td>₹35,000 – ₹60,000</td>
+                                <td>₹40,000 – ₹1,00,000+</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Custom Web App</strong> (React/Node)</td>
+                                <td>Dynamic data, login system, dashboard</td>
+                                <td>₹45,000 – ₹1,20,000</td>
+                                <td>₹50,000 – ₹2,00,000+</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="apps">
+            <div class="container">
+                <h2>Mobile App Development (iOS & Android)</h2>
+                <p>Reach your customers directly on their phones. I develop for both iOS and Android, ensuring a seamless experience for all your users.</p>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>App Type</th>
+                                <th>Examples & Features</th>
+                                <th>Our Price (India)</th>
+                                <th>Market Average (India)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Basic App</strong></td>
+                                <td>To-Do App, Simple Info App</td>
+                                <td>₹8,000 – ₹15,000</td>
+                                <td>₹20,000 – ₹50,000</td>
+                            </tr>
+                            <tr>
+                                <td><strong>API-Based App</strong></td>
+                                <td>Weather App, News App (fetches data)</td>
+                                <td>₹15,000 – ₹25,000</td>
+                                <td>₹30,000 – ₹75,000</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Business App</strong></td>
+                                <td>Appointment booking, Local store ordering</td>
+                                <td>₹25,000 – ₹50,000</td>
+                                <td>₹50,000 – ₹1,50,000</td>
+                            </tr>
+                            <tr>
+                                <td><strong>E-Commerce App</strong></td>
+                                <td>Products, Cart, Payments, User Profiles</td>
+                                <td>₹50,000+</td>
+                                <td>₹1,00,000 – ₹3,00,000+</td>
+                            </tr>
+                             <tr>
+                                <td><strong>Advanced Custom App</strong></td>
+                                <td>Social Media, Chatting, Complex features</td>
+                                <td>₹1,00,000+</td>
+                                <td>₹2,00,000 – ₹5,00,000+</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+
+    
+
+       
+
+         <section id="apps">
+            <div class="container">
+                <h2>AI Chatbot FOR APPS AND WEBSITES </h2>
+                <p>Reach your Client Without Efforts. </p>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>AI Chatbot Type</th>
+                                <th>Examples & Features</th>
+                                <th>Our Price (India)</th>
+                                <th>Market Average (India)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Basic Chatbot</strong></td>
+                                <td>FQA Responses And Leadd capture</td>
+                                <td> ₹4000</td>
+                                <td>₹8000  </td>
+                                
+                            </tr>
+                            <tr>
+                                <td><strong>Standar Chat Boat</strong></td>
+                                <td> All Basic  Features Good For Small Business</td>
+                                <td> ₹10000</td>
+                                <td>₹10000</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Advanced  Ai Chatbot </strong></td>
+                                <td>All Standar Features Ai Base Responses</td>
+                                <td> ₹15000</td>
+                                <td>₹20000</td>
+                                
+                            </tr>
+                            
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+
+
+
+        
+
+        <section id="why-us" class="features">
+            <div class="container">
+                <h2>Why Choose Me?</h2>
+                <ul>
+                    <li><strong>Unbeatable Prices:</strong> Get professional, high-quality work at a fraction of the market cost.</li>
+                    <li><strong>Full Service:</strong> I handle everything from design to deployment for websites, iOS apps, and Android apps.</li>
+                    <li><strong>Modern Technology:</strong> I use the latest tools to ensure your project is fast, secure, and future-proof.</li>
+                    <li><strong>Transparent Pricing:</strong> No hidden fees. The price we agree on is the price you pay.</li>
+                    <li><strong>Customer Satisfaction:</strong> I work closely with you until you are 100% happy with the final product.</li>
+                </ul>
+            </div>
+        </section>
+        
+        <section id="portfolio">
+            <div class="container">
+                <h2>My Portfolio</h2>
+                <p>Here are a few examples of projects I've proudly delivered.</p>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <h3>Project 1: Online Store</h3>
+                        <p><strong>Type:</strong> E-Commerce Website. Developed a complete online store for a local brand, featuring a secure payment gateway and mobile-friendly design.</p>
+                        <a href="https://singhsuraj-tech.github.io/My-First-Website/" class="view-project-btn" target="_blank">
+    View Project
+</a>
+
+                    </div>
+                    <div class="portfolio-item">
+                        <h3>Project 2: Booking App</h3>
+                        <p><strong>Type:</strong> Business App (iOS & Android). Created an app for a local gym that allows members to book sessions and receive notifications.</p>
+                        <a href="https://yourprojectlink.com" class="view-project-btn" target="_blank">
+    View Project
+</a>
+
+                    </div>
+                    <div class="portfolio-item">
+                        <h3>Project 3: Real Estate Site</h3>
+                        <p><strong>Type:</strong> Business Website. A clean, professional site to showcase property listings with a photo gallery and contact form.</p>
+                        <a href="https://singhsuraj-tech.github.io/-Real-Estate-Site/" class="view-project-btn" target="_blank">
+    View Project
+</a>
+
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="process">
+             <div class="container">
+                <h2>How It Works: My 4-Step Process</h2>
+                 <div class="process-grid">
+                     <div class="process-step">
+                         <h3>1. Consultation & Quote</h3>
+                     
+                        <p>We start with a free call to discuss your idea. I'll provide a detailed quote and timeline with no hidden costs.</p>
+                        
+                     </div>
+
+                     <div class="process-step">
+                         <h3>2. Design & Development</h3>
+                         <p>I'll begin designing and developing your project, providing you with regular updates so you can see the progress.</p>
+                                                 
+
+                     </div>
+                     <div class="process-step">
+                         <h3>3. Review & Feedback</h3>
+                         <p>I'll share a preview for you to review. We'll refine it with your feedback until you are 100% satisfied.</p>
+                                                 
+
+                     </div>
+                     <div class="process-step">
+                         <h3>4. Launch & Support</h3>
+                         <p>After your final approval, I will launch your project and ensure everything runs smoothly.</p>
+                     </div>
+                 </div>
+            </div>
+        </section>
+
+        <section id="faq">
+            <div class="container">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-item">
+                    <strong>Q1: Do your prices include domain and hosting?</strong>
+                    <p>My prices cover the design and coding. Domain/hosting are separate, but I can guide you on the best options and help with setup. This gives you full ownership.</p>
+                </div>
+                <div class="faq-item">
+                    <strong>Q2: How long will it take to build my project?</strong>
+                    <p>A simple website can take 5-7 days. E-commerce sites and apps usually take 2-4 weeks, depending on complexity. I provide a clear timeline in the quote.</p>
+                </div>
+                <div class="faq-item">
+                    <strong>Q3: What are the payment terms?</strong>
+                    <p>I require a 50% advance payment to start the project. The remaining 50% is due upon completion, just before we launch.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="cta">
+            <div class="container">
+                <h2>Ready to Start Your Project?</h2>
+                <p>Let's discuss your idea. Contact me today for a free, no-obligation quote!</p>
+                <a href="mailto:Your-Email@example.com" class="cta-button">Email Me for a Free Quote</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 NextGen Solutions. All Rights Reserved.</p>
+            <p>Email: <a href="nextgensloution.com">nextgensloution.com</a> | Phone: <a href="tel:+91 9316842411">+91 9316842411</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>  
